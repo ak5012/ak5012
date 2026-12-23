@@ -30,7 +30,7 @@ Electrical and Computer Engineering student at UT Austin (Minor in Statistics & 
   <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=ak5012&theme=neon-dark" alt="GitHub Streak" /></a>
 </p>
 -->
-
+# 📊 GitHub Snake:
 </div>
 
 <div align="center">
